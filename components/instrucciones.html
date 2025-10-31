@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- CONFIGURACION DE LA CABECERA-->
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" type="text/css" href="../css/styles.css" />
+  <script src="../js/jquery_3.7.1.js"></script>
+  <script src="../js/instrucciones.js"></script>
+
+  <title>BIKOTEREN BILA</title>
+</head>
+
+<body>
+  <header class="cabecera">
+    <h1>BIKOTEREN BILA</h1>
+  </header>
+
+  <main>
+    <section class="instrucciones">
+      <h2>INSTRUCCIONES</h2>
+      <p class="subtitulo">OBJETIVO DEL JUEGO</p>
+      <p class="instruccion">Conseguir todas las parejas de cartas del tablero en el menor tiempo posible</p>
+      <p class="subtitulo">CÓMO JUGAR</p>
+      <p class="instruccion">Se destapan dos cartas pulsando sobre ellas. Si las cartas son iguales se quitan del
+        tablero. Si las cartas son distintas se vuelven a colocar boca abajo, exactamente en el mismo lugar en el que
+        estaban</p>
+      <p class="subtitulo">FIN DEL JUEGO</p>
+      <p class="instruccion">El juego termina cuando se han encontrado todas las parejas y no quedan más cartas en el
+        tablero o cuando el temporizador llegue a 0</p>
+
+    </section>
+
+    <section class="elegir">
+      <h2 id="elegirNivel">ELIGE EL NIVEL</h2>
+      <div class="contenedor-formulario">
+        <form class="formulario_nivel">
+          <input type="radio" name="nivel" value="facil"> FACIL (8 cartas - 30 segundos)<br>
+          <input type="radio" name="nivel" value="medio"> MEDIO (18 cartas - 60 segundos)<br>
+          <input type="radio" name="nivel" value="dificil"> DIFICIL (24 cartas - 90 segundos)<br>
+          <div class="boton_jugar">
+            <input value="JUGAR" id="boton_jugar">
+          </div>
+        </form>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+
+  </footer>
+
+</body>
+
+</html>

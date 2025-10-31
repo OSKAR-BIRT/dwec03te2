@@ -1,0 +1,247 @@
+/* styles.css */
+
+/* -------------------------------- */
+/* Estilos comunes a varias páginas */
+/* -------------------------------- */
+
+.cabecera {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* --------------------- */
+/* Estilos de index.html */
+/* --------------------- */
+
+.main-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cartas {
+    margin: 20px;
+}
+
+.user-passwd {
+    border: 1px solid #ccc;
+    background-color: #eee;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.cuadro-texto {
+    display: flex;
+    justify-content: right;
+    margin: 5px;
+    padding: 10px;
+}
+
+.boton-entrar {
+    display: flex;
+    justify-content: center;
+}
+
+#boton-entrar {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    background-color: #666;
+    height: 25px;
+}
+
+#boton-entrar:hover {
+    background-color: #ccc;
+    color: black;
+    cursor:pointer;
+}
+
+
+#usuario, #password {
+    margin-left: 5px;
+}
+
+/* ---------------------------- */
+/* Estilos de intrucciones.html */
+/* ---------------------------- */
+
+.instrucciones {
+    display: block;
+    text-align: center;
+    margin-left: 30%;
+    margin-right: 30%;
+    padding: 10px;
+    background-color: #ddd;
+    border-radius: 30px;
+}
+
+.subtitulo {
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+.instruccion {
+    text-decoration: none;
+}
+
+.elegir {
+    display: block;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.elegir h2 {
+    margin-bottom: 20px;
+}
+
+.contenedor-formulario {
+    display: flex;
+}
+
+.formulario_nivel {
+    display: block;
+    text-align: left;
+    margin: 0 auto;
+}
+
+.boton_jugar {
+    text-align: center;
+    padding: 10px;
+    height: 20px;
+}
+
+#boton_jugar {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    background-color: #666;
+    height: 25px;
+}
+
+#boton_jugar:hover {
+    background-color: #ccc;
+    color: black;
+    cursor:pointer;
+}
+
+/* ----------------------- */
+/* Estilos de tablero.html */
+/* ----------------------- */
+
+.cabecera_juego{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cabecera {
+    width: 60%;
+    text-align: center;
+}
+
+#indicador_nivel, #temporizador {
+    display: block;
+    align-items: center;
+    justify-content: center;
+    background-color: #ccc;
+    width: 15%;
+    text-align: center;
+    height: 50px;
+    padding: 10px;
+    font-size: large;
+    font-weight: bold;
+}
+
+#indicador_nivel p, #temporizador p {
+    font-size: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+.main_juego {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    /* grid-gap: 5px; */
+    margin:20px 20%;
+    align-items: center;
+    justify-content: center;
+    background-color: #ddd;
+}
+
+.hueco_carta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
+
+.hueco_carta:hover {
+    cursor: pointer;
+}
+
+.botones_tablero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#boton-reset, #boton-salir {
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#boton-reset {
+    background-color: green;
+}
+
+#boton-salir {
+    background-color: orangered;
+}
+
+#boton-salir:hover, #boton-reset:hover {
+    cursor: pointer;
+}
+
+/* ----------------------- */
+/* Estilos de topten.html */
+/* ----------------------- */
+
+/* El botón SALIR tiene los mismos estilos que el botón SALIR de tablero.html*/
+
+.main_topten {
+    display: block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor_tabla {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.botones_topten {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#boton-jugar {
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#boton-jugar {
+    background-color: green;
+}
+
